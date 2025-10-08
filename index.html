@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Report — Environmental Protection</title>
+  <meta name="description" content="Report on Environmental Protection — overview, laws, IT's role, case studies and recommendations." />
+  <style>
+    :root{--accent:#2b8aef;--bg:#e6f5ea;--card:rgba(255,255,255,0.9);--muted:#374151}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed; background-size:cover; color:#0f172a; line-height:1.45}
+    header{background:rgba(255,255,255,0.7); padding:28px 20px; position:sticky; top:0; z-index:30; backdrop-filter:saturate(120%) blur(6px)}
+    .container{max-width:1040px;margin:0 auto;padding:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;border-radius:10px;background:var(--accent);display:grid;place-items:center;color:white;font-weight:700}
+    nav{margin-left:auto}
+    nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;padding:36px 0}
+    .hero h1{margin:0;font-size:28px;color:#065f46}
+    .hero p{margin:8px 0 0;color:#065f46;font-weight:500}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:22px}
+    main{background:transparent}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(11,15,26,0.2)}
+    .section{margin-bottom:18px}
+    h2{margin:0 0 10px;font-size:18px;color:#166534}
+    ul{padding-left:18px}
+    aside .card{position:sticky;top:92px}
+    footer{margin-top:28px;padding:18px 0;color:var(--muted);font-size:14px;text-align:center;background:rgba(255,255,255,0.6)}
+    .toc a{display:block;padding:8px 0;color:var(--accent);text-decoration:none}
+    .download{display:inline-block;margin-top:10px;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    pre{background:#064e3b;color:#d1fae5;padding:12px;border-radius:8px;overflow:auto;font-size:13px}
+    img{width:100%;border-radius:10px;margin:10px 0}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.aside{order:2}}
+    @media print{header, .download, nav{display:none} body{background:white} .container{max-width:100%;padding:0} .card{box-shadow:none;border-radius:0} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">EP</div>
+        <div>
+          <div style="font-weight:700">Report — Environmental Protection</div>
+          <div style="font-size:12px;color:var(--muted)">Overview • Policies • Technology • Case Studies</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#intro">Introduction</a>
+        <a href="#laws">Laws</a>
+        <a href="#it-role">Role of IT</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#recommendations">Recommendations</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1350&q=80" alt="Forest view - environmental protection" />
+        <h1 id="intro">Report on Environmental Protection</h1>
+        <p>This website presents an organized report on environmental protection — definitions, major laws, the role of information technology, case studies, and policy recommendations suitable for academic or institutional submission.</p>
+        <div style="margin-top:12px">
+          <a class="download" href="#" onclick="window.print();return false">Print / Save as PDF</a>
+          <a class="download" href="#references" style="background:#10b981;margin-left:8px">Jump to References</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid">
+      <main>
+        <article class="card">
+          <section class="section">
+            <h2>Executive Summary</h2>
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" alt="Clean river and green forest" />
+            <p>Environmental protection includes actions, laws and technologies to preserve natural resources and ecosystems while enabling sustainable development. This report highlights the legal framework, how IT contributes to monitoring & enforcement, real-world case studies and clear, implementable recommendations for stakeholders.</p>
+          </section>
+
+          <section class="section">
+            <h2 id="laws">Key Laws & Policies (Short)</h2>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="Law and environment balance" />
+            <ul>
+              <li>Environmental Protection Act — scope and enforcement mechanisms.</li>
+              <li>Air and Water Acts — standards, permissible limits and penalties.</li>
+              <li>Wildlife Protection and Forest Conservation Acts — habitat protection.</li>
+              <li>International agreements (Paris Agreement, CBD) — commitments & targets.</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2 id="it-role">Role of Information Technology</h2>
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Technology in environmental monitoring" />
+            <p>IT is transforming environmental protection through data-driven monitoring, citizen science, remote sensing and automation. Key contributions:</p>
+            <ul>
+              <li><strong>Remote sensing & GIS:</strong> satellite imagery and GIS for land-use change detection and deforestation monitoring.</li>
+              <li><strong>IoT & sensors:</strong> air, water and soil sensors reporting real-time pollutant levels.</li>
+              <li><strong>Data platforms & dashboards:</strong> aggregated open-data portals for transparency and policymaker dashboards.</li>
+              <li><strong>Machine learning:</strong> predictive models for pollution hotspots, species distribution, and disaster forecasting.</li>
+              <li><strong>Mobile apps & crowdsourcing:</strong> reporting pollution incidents and enabling community participation.</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2 id="case-studies">Case Studies (Illustrative)</h2>
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80" alt="Forest conservation aerial view" />
+            <div class="case-grid">
+              <div style="padding:10px;border-radius:8px;background:#f0fdf4">
+                <h3 style="margin:0;font-size:15px">Urban Air Monitoring</h3>
+                <p style="margin:6px 0 0">City-wide low-cost sensor networks that complement government stations and inform health advisories.</p>
+              </div>
+              <div style="padding:10px;border-radius:8px;background:#f0fdf4">
+                <h3 style="margin:0;font-size:15px">Forest Change Detection</h3>
+                <p style="margin:6px 0 0">Using open satellite data to detect illegal logging and speed enforcement.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2 id="data">Sample Data & Simple Algorithm</h2>
+            <img src="https://images.unsplash.com/photo-1520962918287-7448c2878f65?auto=format&fit=crop&w=800&q=80" alt="Environmental sensors and data analysis" />
+            <p>A sample pseudocode to flag sensor alerts when pollutant levels cross thresholds over sustained periods:</p>
+            <pre>FOR each sensor:
+  compute rolling_avg = average(last N readings)
+  IF rolling_avg > threshold THEN
+    increment alert_counter
+  ELSE
+    reset alert_counter
+  IF alert_counter > K THEN
+    emit alert (location, pollutant, rolling_avg)</pre>
+          </section>
+
+          <section class="section">
+            <h2 id="recommendations">Recommendations</h2>
+            <ol>
+              <li>Invest in interoperable open-data platforms and publish standardized APIs.</li>
+              <li>Scale low-cost sensor networks alongside periodic reference-grade monitoring.</li>
+              <li>Use satellite & AI for rapid detection; pair remote alerts with on-ground verification protocols.</li>
+              <li>Create legal guidelines for digital evidence and data retention to aid enforcement.</li>
+              <li>Engage local communities via mobile reporting and capacity-building programs.</li>
+            </ol>
+          </section>
+
+          <section class="section" id="references">
+            <h2>References & Further Reading</h2>
+            <ul>
+              <li>Official environmental acts, government portals and national policy documents (link to local authorities).</li>
+              <li>Key scientific papers on remote sensing, IoT monitoring and environmental data governance.</li>
+              <li>Open data platforms (national & international) for satellite imagery and air quality.</li>
+            </ul>
+          </section>
+        </article>
+      </main>
+
+      <aside class="aside">
+        <div class="card">
+          <h3 style="margin-top:0">Report at a glance</h3>
+          <p style="margin:6px 0;color:var(--muted)">Quick links, metrics and contact for the report author.</p>
+          <div class="toc">
+            <a href="#intro">Introduction</a>
+            <a href="#laws">Laws & Policies</a>
+            <a href="#it-role">Role of IT</a>
+            <a href="#case-studies">Case Studies</a>
+            <a href="#recommendations">Recommendations</a>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Author:</strong>
+            <div style="font-size:13px;color:var(--muted)">Meet Patil</div>
+            <strong style="display:block;margin-top:8px">Affiliation:</strong>
+            <div style="font-size:13px;color:var(--muted)">Rajiv Gandhi Institute of Technology</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="container">Made with care • Edit this file to add more local data or institution details. Last updated: October 8, 2025.</div>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if(target){ e.preventDefault(); target.scrollIntoView({behavior:'smooth',block:'start'}); }
+      })
+    });
+  </script>
+</body>
+</html>
